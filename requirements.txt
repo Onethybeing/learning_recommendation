@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+asyncpg
+sqlalchemy[asyncio]
+redis[hiredis]
+qdrant-client
+groq
+sentence-transformers
+numpy
+python-dotenv
+httpx
